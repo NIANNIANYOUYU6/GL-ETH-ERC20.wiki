@@ -1,4 +1,4 @@
-Welcome to the GL-ETH-ERC20 wiki!
+Welcome to the GL-ETH-ERC20 !
 /**
  *Submitted for verification at Etherscan.io on 2020-03-25
 */
